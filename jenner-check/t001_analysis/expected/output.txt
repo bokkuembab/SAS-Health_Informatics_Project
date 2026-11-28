@@ -1,0 +1,621 @@
+                                                   The Jenner System             09:19 Saturday, November 28, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                   Cumulative    Cumulative
+                         Satisfaction    Frequency    Percent     Frequency      Percent
+                         ---------------------------------------------------------------------
+                         0                      20     20.00           20        20.00
+                         1                      80     80.00          100       100.00
+
+                                                                 Cumulative    Cumulative
+                            Contact    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            0                 20     20.00           20        20.00
+                            1                 31     31.00           51        51.00
+                            2                 31     31.00           82        82.00
+                            3                 18     18.00          100       100.00
+
+                                                                 Cumulative    Cumulative
+                           Activity    Frequency    Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           0                  68     68.00           68        68.00
+                           1                  32     32.00          100       100.00
+
+                                                               Cumulative    Cumulative
+                              sex    Frequency    Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              1             47     47.00           47        47.00
+                              2             53     53.00          100       100.00
+
+                                                                Cumulative    Cumulative
+                            Income    Frequency    Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            0                33     33.00           33        33.00
+                            1                22     22.00           55        55.00
+                            2                35     35.00           90        90.00
+                            3                10     10.00          100       100.00
+
+                                                                 Cumulative    Cumulative
+                            Economy    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            0                 62     62.00           62        62.00
+                            1                 38     38.00          100       100.00
+
+                                                                Cumulative    Cumulative
+                            Stress    Frequency    Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            0                19     19.00           19        19.00
+                            1                55     55.00           74        74.00
+                            2                26     26.00          100       100.00
+
+                                                                  Cumulative    Cumulative
+                          SelfHealth    Frequency    Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          0                    34     34.00           34        34.00
+                          1                    46     46.00           80        80.00
+                          2                    20     20.00          100       100.00
+
+                                                                  Cumulative    Cumulative
+                           SleepLoss    Frequency    Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           0                   66     66.00           66        66.00
+                           1                   27     27.00           93        93.00
+                           2                    7      7.00          100       100.00
+
+                                                                Cumulative    Cumulative
+                             Marry    Frequency    Percent     Frequency      Percent
+                             --------------------------------------------------------------
+                             0               63     63.00           63        63.00
+                             1               37     37.00          100       100.00
+                                                   The Jenner System             09:19 Saturday, November 28, 2026     2
+
+                                                  The MEANS Procedure
+
+                    Variable      N            Mean         Std Dev         Minimum         Maximum
+                    -------------------------------------------------------------------------------
+                    age         100      54.3300000      17.1098973      19.0000000      88.0000000
+                    Exercise    100     169.1000000     320.5931844       0.0000000    2100.0000000
+                    -------------------------------------------------------------------------------
+
+                                                   The Jenner System             09:19 Saturday, November 28, 2026     3
+
+                                                   The FREQ Procedure
+
+                                            Table of Contact by Satisfaction
+
+                                          Contact     Satisfaction
+
+                                          Frequency|
+                                          Percent  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |      3 |     17 |     20
+                                                   |   3.00 |  17.00 |  20.00
+                                          ---------+--------+--------+
+                                                 1 |      5 |     26 |     31
+                                                   |   5.00 |  26.00 |  31.00
+                                          ---------+--------+--------+
+                                                 2 |      9 |     22 |     31
+                                                   |   9.00 |  22.00 |  31.00
+                                          ---------+--------+--------+
+                                                 3 |      3 |     15 |     18
+                                                   |   3.00 |  15.00 |  18.00
+                                          ---------+--------+--------+
+                                          Total          20       80      100
+                                                      20.00    80.00   100.00
+
+                                    Statistics for Table of Contact by Satisfaction
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      2.3085    0.5109
+                                 Likelihood Ratio Chi-Square    3      2.2088    0.5302
+                                 Mantel-Haenszel Chi-Square     1      0.4145    0.5197
+                                 Phi Coefficient                       0.1519
+                                 Contingency Coefficient               0.1502
+                                 Cramer's V                            0.1519
+
+            WARNING: 25% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                   Sample Size = 100
+
+
+                                           Table of Activity by Satisfaction
+
+                                          Activity     Satisfaction
+
+                                          Frequency|
+                                          Percent  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |     12 |     56 |     68
+                                                   |  12.00 |  56.00 |  68.00
+                                          ---------+--------+--------+
+                                                 1 |      8 |     24 |     32
+                                                   |   8.00 |  24.00 |  32.00
+                                          ---------+--------+--------+
+                                          Total          20       80      100
+                                                      20.00    80.00   100.00
+
+                                    Statistics for Table of Activity by Satisfaction
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      0.7353    0.3912
+                                 Likelihood Ratio Chi-Square    1      0.7151    0.3977
+                                 Continuity Adj. Chi-Square     1      0.3475    0.5555
+                                 Mantel-Haenszel Chi-Square     1      0.7279    0.3936
+                                 Phi Coefficient                      -0.0857
+                                 Contingency Coefficient               0.0854
+                                 Cramer's V                           -0.0857
+
+                                 Fisher's Exact Test
+                                 ----------------------------------
+                                 Cell (1,1) Frequency (F)                           12
+                                 Left-sided Pr <= F                             0.2738
+                                 Right-sided Pr >= F                            0.8691
+
+                                 Table Probability (P)                          0.1429
+                                 Two-sided Pr <= P                              0.4280
+
+                                                   Sample Size = 100
+
+
+                                              Table of sex by Satisfaction
+
+                                          sex       Satisfaction
+
+                                          Frequency|
+                                          Percent  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 1 |      9 |     38 |     47
+                                                   |   9.00 |  38.00 |  47.00
+                                          ---------+--------+--------+
+                                                 2 |     11 |     42 |     53
+                                                   |  11.00 |  42.00 |  53.00
+                                          ---------+--------+--------+
+                                          Total          20       80      100
+                                                      20.00    80.00   100.00
+
+                                      Statistics for Table of sex by Satisfaction
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      0.0401    0.8412
+                                 Likelihood Ratio Chi-Square    1      0.0402    0.8411
+                                 Continuity Adj. Chi-Square     1      0.0000    1.0000
+                                 Mantel-Haenszel Chi-Square     1      0.0397    0.8420
+                                 Phi Coefficient                      -0.0200
+                                 Contingency Coefficient               0.0200
+                                 Cramer's V                           -0.0200
+
+                                 Fisher's Exact Test
+                                 ----------------------------------
+                                 Cell (1,1) Frequency (F)                            9
+                                 Left-sided Pr <= F                             0.5211
+                                 Right-sided Pr >= F                            0.6726
+
+                                 Table Probability (P)                          0.1938
+                                 Two-sided Pr <= P                              1.0000
+
+                                                   Sample Size = 100
+
+
+                                            Table of Income by Satisfaction
+
+                                          Income     Satisfaction
+
+                                          Frequency|
+                                          Percent  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |      2 |     31 |     33
+                                                   |   2.00 |  31.00 |  33.00
+                                          ---------+--------+--------+
+                                                 1 |      6 |     16 |     22
+                                                   |   6.00 |  16.00 |  22.00
+                                          ---------+--------+--------+
+                                                 2 |      8 |     27 |     35
+                                                   |   8.00 |  27.00 |  35.00
+                                          ---------+--------+--------+
+                                                 3 |      4 |      6 |     10
+                                                   |   4.00 |   6.00 |  10.00
+                                          ---------+--------+--------+
+                                          Total          20       80      100
+                                                      20.00    80.00   100.00
+
+                                     Statistics for Table of Income by Satisfaction
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     3      7.4134    0.0598
+                                 Likelihood Ratio Chi-Square    3      8.1205    0.0436
+                                 Mantel-Haenszel Chi-Square     1      5.5277    0.0187
+                                 Phi Coefficient                       0.2723
+                                 Contingency Coefficient               0.2627
+                                 Cramer's V                            0.2723
+
+            WARNING: 25% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                   Sample Size = 100
+
+
+                                            Table of Economy by Satisfaction
+
+                                          Economy     Satisfaction
+
+                                          Frequency|
+                                          Percent  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |     11 |     51 |     62
+                                                   |  11.00 |  51.00 |  62.00
+                                          ---------+--------+--------+
+                                                 1 |      9 |     29 |     38
+                                                   |   9.00 |  29.00 |  38.00
+                                          ---------+--------+--------+
+                                          Total          20       80      100
+                                                      20.00    80.00   100.00
+
+                                    Statistics for Table of Economy by Satisfaction
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      0.5199    0.4709
+                                 Likelihood Ratio Chi-Square    1      0.5124    0.4741
+                                 Continuity Adj. Chi-Square     1      0.2149    0.6430
+                                 Mantel-Haenszel Chi-Square     1      0.5147    0.4731
+                                 Phi Coefficient                      -0.0721
+                                 Contingency Coefficient               0.0719
+                                 Cramer's V                           -0.0721
+
+                                 Fisher's Exact Test
+                                 ----------------------------------
+                                 Cell (1,1) Frequency (F)                           11
+                                 Left-sided Pr <= F                             0.3183
+                                 Right-sided Pr >= F                            0.8363
+
+                                 Table Probability (P)                          0.1546
+                                 Two-sided Pr <= P                              0.6073
+
+                                                   Sample Size = 100
+
+
+                                            Table of Stress by Satisfaction
+
+                                          Stress     Satisfaction
+
+                                          Frequency|
+                                          Percent  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |      3 |     16 |     19
+                                                   |   3.00 |  16.00 |  19.00
+                                          ---------+--------+--------+
+                                                 1 |      9 |     46 |     55
+                                                   |   9.00 |  46.00 |  55.00
+                                          ---------+--------+--------+
+                                                 2 |      8 |     18 |     26
+                                                   |   8.00 |  18.00 |  26.00
+                                          ---------+--------+--------+
+                                          Total          20       80      100
+                                                      20.00    80.00   100.00
+
+                                     Statistics for Table of Stress by Satisfaction
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     2      2.5497    0.2795
+                                 Likelihood Ratio Chi-Square    2      2.3881    0.3030
+                                 Mantel-Haenszel Chi-Square     1      1.8016    0.1795
+                                 Phi Coefficient                       0.1597
+                                 Contingency Coefficient               0.1577
+                                 Cramer's V                            0.1597
+
+                                                   Sample Size = 100
+
+
+                                          Table of SelfHealth by Satisfaction
+
+                                          SelfHealth     Satisfaction
+
+                                          Frequency|
+                                          Percent  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |      2 |     32 |     34
+                                                   |   2.00 |  32.00 |  34.00
+                                          ---------+--------+--------+
+                                                 1 |      7 |     39 |     46
+                                                   |   7.00 |  39.00 |  46.00
+                                          ---------+--------+--------+
+                                                 2 |     11 |      9 |     20
+                                                   |  11.00 |   9.00 |  20.00
+                                          ---------+--------+--------+
+                                          Total          20       80      100
+                                                      20.00    80.00   100.00
+
+                                   Statistics for Table of SelfHealth by Satisfaction
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     2     20.2054    <.0001
+                                 Likelihood Ratio Chi-Square    2     18.1076    0.0001
+                                 Mantel-Haenszel Chi-Square     1     16.5555    <.0001
+                                 Phi Coefficient                       0.4495
+                                 Contingency Coefficient               0.4100
+                                 Cramer's V                            0.4495
+
+                                                   Sample Size = 100
+
+
+                                          Table of SleepLoss by Satisfaction
+
+                                          SleepLoss     Satisfaction
+
+                                          Frequency|
+                                          Percent  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |      7 |     59 |     66
+                                                   |   7.00 |  59.00 |  66.00
+                                          ---------+--------+--------+
+                                                 1 |      8 |     19 |     27
+                                                   |   8.00 |  19.00 |  27.00
+                                          ---------+--------+--------+
+                                                 2 |      5 |      2 |      7
+                                                   |   5.00 |   2.00 |   7.00
+                                          ---------+--------+--------+
+                                          Total          20       80      100
+                                                      20.00    80.00   100.00
+
+                                   Statistics for Table of SleepLoss by Satisfaction
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     2     16.7764    0.0002
+                                 Likelihood Ratio Chi-Square    2     14.2470    0.0008
+                                 Mantel-Haenszel Chi-Square     1     15.5603    <.0001
+                                 Phi Coefficient                       0.4096
+                                 Contingency Coefficient               0.3790
+                                 Cramer's V                            0.4096
+
+                                                   Sample Size = 100
+
+
+                                             Table of Marry by Satisfaction
+
+                                          Marry     Satisfaction
+
+                                          Frequency|
+                                          Percent  |       0|       1|  Total
+                                          ---------+--------+--------+
+                                                 0 |     10 |     53 |     63
+                                                   |  10.00 |  53.00 |  63.00
+                                          ---------+--------+--------+
+                                                 1 |     10 |     27 |     37
+                                                   |  10.00 |  27.00 |  37.00
+                                          ---------+--------+--------+
+                                          Total          20       80      100
+                                                      20.00    80.00   100.00
+
+                                     Statistics for Table of Marry by Satisfaction
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      1.8125    0.1782
+                                 Likelihood Ratio Chi-Square    1      1.7671    0.1837
+                                 Continuity Adj. Chi-Square     1      1.1824    0.2769
+                                 Mantel-Haenszel Chi-Square     1      1.7944    0.1804
+                                 Phi Coefficient                      -0.1346
+                                 Contingency Coefficient               0.1334
+                                 Cramer's V                           -0.1346
+
+                                 Fisher's Exact Test
+                                 ----------------------------------
+                                 Cell (1,1) Frequency (F)                           10
+                                 Left-sided Pr <= F                             0.1388
+                                 Right-sided Pr >= F                            0.9443
+
+                                 Table Probability (P)                          0.0831
+                                 Two-sided Pr <= P                              0.2023
+
+                                                   Sample Size = 100
+
+                                                   The Jenner System             09:19 Saturday, November 28, 2026     4
+
+                                                  The TTEST Procedure
+                                                     Variable:  age
+
+                Satisfaction  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                0                                  20   60.4500   16.8756    3.7735   34.0000   88.0000
+                1                                  80   52.8000   16.9268    1.8925   19.0000   85.0000
+                Diff (1-2)    Pooled                     7.6500   16.9169    4.2292                    
+                Diff (1-2)    Satterthwaite              7.6500              4.2215                    
+
+                                                          95% CL Mean                  95% CL Std Dev
+                Satisfaction  Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                0                             60.4500   52.5520   68.3480   16.8756   12.8338   24.6481
+                1                             52.8000   49.0331   56.5669   16.9268   14.6493   20.0493
+                Diff (1-2)    Pooled           7.6500   -0.7428   16.0428   16.9169   14.8440   19.6681
+                Diff (1-2)    Satterthwaite    7.6500   -0.9799   16.2799                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            98      1.81    0.0735
+                                 Satterthwaite  Unequal      29.314      1.81    0.0802
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        79        19      1.01    0.9542
+                                                  The TTEST Procedure
+                                                  Variable:  Exercise
+
+                Satisfaction  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                0                                  20   93.0000     179.7   40.1844         0     570.0
+                1                                  80     188.1     345.3   38.6006         0    2100.0
+                Diff (1-2)    Pooled                   -95.1250     319.9   79.9810                    
+                Diff (1-2)    Satterthwaite            -95.1250             55.7207                    
+
+                                                          95% CL Mean                  95% CL Std Dev
+                Satisfaction  Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+                ------------  -------------  --------  --------  --------  --------  --------  --------
+                0                             93.0000    8.8930     177.1     179.7     136.7     262.5
+                1                               188.1     111.3     265.0     345.3     298.8     408.9
+                Diff (1-2)    Pooled         -95.1250    -253.8   63.5947     319.9     280.7     372.0
+                Diff (1-2)    Satterthwaite  -95.1250    -206.6   16.3997                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            98     -1.19    0.2372
+                                 Satterthwaite  Unequal      58.302     -1.71    0.0931
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        79        19      3.69    0.0023
+
+                                                   The Jenner System             09:19 Saturday, November 28, 2026     5
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information              
+
+                                      Data Set                   WORK.FINALPJ_DATA
+                                      Response Variable          Satisfaction     
+                                      Number of Response Levels  2                
+                                      Model                      binary logit     
+                                      Optimization Technique     Fisher's scoring 
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                    Response Profile              
+                                        Probability modeled is Satisfaction='1'   
+
+                                      Ordered Value  Satisfaction  Total Frequency
+                                      -------------  ------------  ---------------
+                                                  1  0                          20
+                                                  2  1                          80
+
+                                                Class Level Information              
+
+                                                               Design Variables
+                                   Class       Value                                 
+                                   ----------  --------  --------  --------  --------
+                                   Contact     0               -1        -1        -1
+                                               1                1         0         0
+                                               2                0         1         0
+                                               3                0         0         1
+                                   Activity    0               -1                    
+                                               1                1                    
+                                   sex         1                1                    
+                                               2               -1                    
+                                   Income      0               -1        -1        -1
+                                               1                1         0         0
+                                               2                0         1         0
+                                               3                0         0         1
+                                   Economy     0               -1                    
+                                               1                1                    
+                                   Stress      0               -1        -1          
+                                               1                1         0          
+                                               2                0         1          
+                                   SelfHealth  0               -1        -1          
+                                               1                1         0          
+                                               2                0         1          
+                                   SleepLoss   0               -1        -1          
+                                               1                1         0          
+                                               2                0         1          
+                                   Marry       0               -1                    
+                                               1                1                    
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               102.080                    90.143
+                                  SC                104.686                   139.641
+                                  -2 Log L          100.080                    52.143
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     47.9379        18      0.0002
+                                   Score                41.9290        18      0.0011
+                                   Wald                 18.2234        18      0.4410
+
+                                              Type 3 Analysis of Effects            
+
+                                   Effect            DF  Wald Chi-Square  Pr > ChiSq
+                                   ----------  --------  ---------------  ----------
+                                   Contact            3           5.6677      0.1289
+                                   Activity           1           0.3308      0.5652
+                                   sex                1           1.1634      0.2808
+                                   age                1           1.8847      0.1698
+                                   Income             3           6.0902      0.1073
+                                   Economy            1           0.5619      0.4535
+                                   Stress             2           0.6021      0.7400
+                                   SelfHealth         2          10.2376      0.0060
+                                   SleepLoss          2           7.1662      0.0278
+                                   Marry              1           0.3847      0.5351
+                                   Exercise           1           0.7155      0.3976
+
+                                       Analysis of Maximum Likelihood Estimates                       
+
+                 Parameter                   DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                 ----------  --------  --------  --------  --------------  ---------------  ----------
+                 Intercept                    1    3.3067          2.1737           2.3142      0.1282
+                 Contact     1                1    0.7585          0.7803           0.9449      0.3310
+                 Contact     2                1   -1.8665          0.7896           5.5885      0.0181
+                 Contact     3                1    0.4320          0.9308           0.2154      0.6426
+                 Activity    1                1    0.3170          0.5512           0.3308      0.5652
+                 sex         1                1   -0.4844          0.4491           1.1634      0.2808
+                 age                          1   -0.0490          0.0357           1.8847      0.1698
+                 Income      1                1   -2.0540          0.9273           4.9060      0.0268
+                 Income      2                1    0.8218          0.6838           1.4447      0.2294
+                 Income      3                1    0.6051          1.1513           0.2763      0.5992
+                 Economy     1                1   -0.3557          0.4745           0.5619      0.4535
+                 Stress      1                1    0.0643          0.5773           0.0124      0.9113
+                 Stress      2                1    0.5675          0.7681           0.5459      0.4600
+                 SelfHealth  1                1    0.6310          0.5647           1.2484      0.2639
+                 SelfHealth  2                1   -2.9443          0.9220          10.1985      0.0014
+                 SleepLoss   1                1    0.8390          0.7109           1.3931      0.2379
+                 SleepLoss   2                1   -2.6639          1.0732           6.1609      0.0131
+                 Marry       1                1   -0.2885          0.4651           0.3847      0.5351
+                 Exercise                     1   0.00205         0.00243           0.7155      0.3976
+
+                                                 Odds Ratio Estimates                     
+
+                                                                95% Wald Confidence Limits
+                             Effect             Point Estimate                            
+                             -----------------  --------------  ------------  ------------
+                             Contact 1 vs 0              1.086         0.082        14.355
+                             Contact 2 vs 0              0.079         0.005         1.200
+                             Contact 3 vs 0              0.783         0.035        17.295
+                             Activity 1 vs 0             1.885         0.217        16.361
+                             sex 1 vs 2                  0.380         0.065         2.207
+                             age                         0.952         0.888         1.021
+                             Income 1 vs 0               0.068         0.005         0.877
+                             Income 2 vs 0               1.215         0.089        16.555
+                             Income 3 vs 0               0.978         0.026        37.193
+                             Economy 1 vs 0              0.491         0.076         3.154
+                             Stress 1 vs 0               2.006         0.164        24.474
+                             Stress 2 vs 0               3.318         0.159        69.057
+                             SelfHealth 1 vs 0           0.186         0.017         2.084
+                             SelfHealth 2 vs 0           0.005        <0.001         0.165
+                             SleepLoss 1 vs 0            0.373         0.058         2.395
+                             SleepLoss 2 vs 0            0.011        <0.001         0.305
+                             Marry 1 vs 0                0.562         0.091         3.477
+                             Exercise                    1.002         0.997         1.007
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      92.4  Somers' D     0.848
+                             Percent Discordant       7.6  Gamma         0.848
+                             Percent Tied             0.0  Tau-a         0.274
+                             Pairs                   1600  c             0.924
+
