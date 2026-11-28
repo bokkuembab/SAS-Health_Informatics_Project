@@ -1,0 +1,62 @@
+                                                   The Jenner System             09:19 Saturday, November 28, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  con
+
+                                                        Moments
+
+                            N                          60    Sum Weights                 60
+                            Mean                    14.05    Sum Observations           843
+                            Std Deviation      9.59241402    Variance            92.0144068
+                            Skewness            0.6805467    Kurtosis            -0.4634341
+                            Uncorrected SS          17273    Corrected SS           5428.85
+                            Coeff Variation    68.2734094    Std Error Mean      1.23837533
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     14.05000     Std Deviation            9.59241
+                                 Median   11.00000     Variance                92.01441
+                                 Mode      5.00000     Range                   39.00000
+                                                       Interquartile Range     15.50000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 5.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.34551    Pr > |t|    <.0001
+                                    Sign           M        30    Pr >= |M|   <.0001
+                                    Signed Rank    S       915    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        40.0
+                                                99%             40.0
+                                                95%             32.0
+                                                90%             27.0
+                                                75% Q3          21.5
+                                                50% Median      11.0
+                                                25% Q1           6.0
+                                                10%              4.0
+                                                5%               2.5
+                                                1%               1.0
+                                                0% Min           1.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                                1        59        28        45
+                                                2        41        32        13
+                                                2        22        32        56
+                                                3        14        34        25
+                                                3         6        40        23
+

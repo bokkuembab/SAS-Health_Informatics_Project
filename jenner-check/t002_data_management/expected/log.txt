@@ -1,0 +1,225 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data chs19_all;
+4            input sex age qoc_07z1 enb_01z1 enb_02z1 enb_03z1 enb_04z1 enb_05z1 enb_06z1 enb_07z1 fma_12z1 fma_13z1 fma_14z1 soa_01z1 mta_01z1 qoa_01z1 mtb_07c1 sod_02z2 pha_04z1 pha_05z1 pha_06z1 pha_07z1 pha_08z1 pha_09z1;
+5            datalines;
+66         ;
+67         run;
+NOTE: DATA WORK.CHS19_ALL
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set WORK.CHS19_ALL has 60 observations and 24 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+68
+69         /*
+70          * 20207015 위예진
+71          * 2021년 헬스인포메틱스 과목 기말 프로젝트
+72          * 주제: 지인과 연락빈도, 친목여가활동 여부에 따른 주관적 스트레스와 삶의 만족도
+73          * 종속변수: 삶의 만족도
+74          * 관심변수: 지인과 연락빈도, 친목/여가활동 여부
+75          * 통제변수: 성별, 나이, 소득수준, 경제활동 여부, 주관적 스트레스, 주관적 건강수준, 수면장애, 혼인상태, 1주일 운동시간
+76         */
+77
+78         /****Data management****/
+79         data a;
+80         set chs19_all;
+81         run;
+NOTE: DATA WORK.A
+
+
+NOTE: There were 60 observations read from the data set WORK.CHS19_ALL.
+NOTE: The data set WORK.A has 60 observations and 24 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+82
+83         data b;
+84         set a;
+85
+86
+87         /*** 종속변수 ***/
+88         /* Satisfaction(삶의 만족도) 변수 생성
+89          * 삶의 만족도 변수(qoc_07z1) 사용
+90          * 1-5: 0(불만족), 6-10: 1(만족), 응답거부/모름: 삭제*/
+91         if qoc_07z1 in (1,2,3,4,5) then Satisfaction=0;
+92         else if qoc_07z1 in (6,7,8,9,10) then Satisfaction=1;
+93         else delete;
+94
+95
+96         /*** 관심변수 ***/
+97         /* Contact(지인과 연락빈도) 변수 생성
+98          * 친척/이웃/친구와 연락 빈도(enb_01z1, enb_02z1, enb_03z1) 사용
+99          * 사분위 생성*/
+100        con=0;
+101        if enb_01z1=1 then con=con;
+102        else if enb_01z1=2 then con=con+1;
+103        else if enb_01z1=3 then con=con+2;
+104        else if enb_01z1=4 then con=con+4;
+105        else if enb_01z1=5 then con=con+8;
+106        else if enb_01z1=6 then con=con+16;
+107        else delete;
+108
+109        if enb_02z1=1 then con=con;
+110        else if enb_02z1=2 then con=con+1;
+111        else if enb_02z1=3 then con=con+2;
+112        else if enb_02z1=4 then con=con+4;
+113        else if enb_02z1=5 then con=con+8;
+114        else if enb_02z1=6 then con=con+16;
+115        else delete;
+116
+117        if enb_03z1=1 then con=con;
+118        else if enb_03z1=2 then con=con+1;
+119        else if enb_03z1=3 then con=con+2;
+120        else if enb_03z1=4 then con=con+4;
+121        else if enb_03z1=5 then con=con+8;
+122        else if enb_03z1=6 then con=con+16;
+123        else delete;
+124        run;
+NOTE: DATA WORK.B
+
+
+NOTE: There were 60 observations read from the data set WORK.A.
+NOTE: The data set WORK.B has 60 observations and 26 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+125
+126        /*한달동안 지인과 연락횟수 사분위 확인*/
+127        proc univariate data=b;
+128        var con; run;
+NOTE: PROC UNIVARIATE
+129
+130        data c;
+131        set b;
+132        if con>32 then Contact=0;
+133        else if con<33 and con>18 then Contact=1;
+134        else if con<19 and con>9 then Contact=2;
+135        else Contact=3;
+136
+137        /* Activity(외부 활동) 변수 생성
+138         * 종교/친목/여가레저/자선단체 활동(enb_04z1, enb_05z1, enb_06z1, enb_07z1) 사용
+139         * 예라고 답한 수가 1-4개: 0, 0개: 1
+140         * 새로운 외부 활동 범주형 변수를 생성 */
+141        act=0;
+142        if enb_04z1=1 then act=act+1;
+143        else if enb_04z1=2 then act=act;
+144        else delete;
+145        if enb_05z1=1 then act=act+1;
+146        else if enb_05z1=2 then act=act;
+147        else delete;
+148        if enb_06z1=1 then act=act+1;
+149        else if enb_06z1=2 then act=act;
+150        else delete;
+151        if enb_07z1=1 then act=act+1;
+152        else if enb_07z1=2 then act=act;
+153        else delete;
+154
+155        if act in (1,2,3,4) then Activity=0;
+156        else if act=0 then Activity=1;
+157        else delete;
+158
+159
+160        /*** 통제변수 ***/
+161        /* Income(소득수준) 변수 생성
+162         * 가구소득(fma_24z2)을 활용
+163         * 500만원 이상: 0, 300-500만원: 1, 100-300만원: 2, 100만원 미만: 3
+164         * 응답거부, 모름은 삭제 */
+165        if fma_12z1 in (7,9) then delete;
+166        else if fma_12z1=1 and fma_13z1 not in (77777,99999) then inc=fma_13z1/12;
+167        else if fma_12z1=2 and fma_14z1 not in (77777,99999) then inc=fma_14z1;
+168        else delete;
+169
+170        if inc>=500 then Income=0;
+171        else if inc>=300 and inc<500 then Income=1;
+172        else if inc>=100 and inc<300 then Income=2;
+173        else Income=3;
+174
+175
+176        /* Economy(경제활동여부) 변수 생성
+177         * 경제활동여부(soa_01z1)을 활용
+178         * 예: 0, 아니오: 1, 응답거부/모름: 삭제 */
+179        if soa_01z1=1 then Economy=0;
+180        else if soa_01z1=2 then Economy=1;
+181        else delete;
+182
+183        /* Stress(주관적 스트레스) 변수 생성
+184         * 주관적 스트레스 변수(mta_01z1) 사용
+185         * 거의안느낌: 0, 조금: 1, 대단히많이/많이: 2, 응답거부/모름: 삭제*/
+186        if mta_01z1=4 then Stress=0;
+187        else if mta_01z1=3 then Stress=1;
+188        else if mta_01z1 in (1,2) then Stress=2;
+189        else delete;
+190
+191        /* SelfHealth(주관적 건강수준) 변수 생성
+192         * 주관적 건강수준 변수(qoa_01z1) 사용
+193         * 매우좋음/좋음: 0, 보통: 1, 나쁨/매우나쁨: 2, 응답거부/모름: 삭제 */
+194        if qoa_01z1 in (1,2) then SelfHealth=0;
+195        else if qoa_01z1 in (3) then SelfHealth=1;
+196        else if qoa_01z1 in (4,5) then SelfHealth=2;
+197        else delete;
+198
+199        /* SleepLoss(수면장애) 변수 생성
+200         * 수면장애(mtb_07c1)을 활용
+201         * 전혀 아니다: 0, 여러날: 1, 일주일이상/거의매일: 2, 응답거부/모름: 삭제 */
+202        if mtb_07c1=1 then SleepLoss=0;
+203        else if mtb_07c1=2 then SleepLoss=1;
+204        else if mtb_07c1 in (3,4) then SleepLoss=2;
+205        else delete;
+206
+207        /* Marry(혼인상태) 변수 생성
+208         * 혼인상태(sod_02z2)을 활용
+209         * 배우자 있음: 0, 이혼/사별/별거/미혼: 1, 응답거부/모름: 삭제 */
+210        if sod_02z2=1 then Marry=0;
+211        else if sod_02z2 in (2,3,4,5) then Marry=1;
+212        else delete;
+213
+214        /* Exercise(1주일 운동시간) 변수 생성
+215         * 격렬한 신체활동 일수/시간(시)/(분)(pha_04z1,pha_05z1,pha_06z1): hard 변수
+216         * 중등도 신체활동 일수/시간(시)/(분)(pha_07z1,pha_08z1,pha_09z1): normal 변수
+217         * hard, normal의 시간 더해서 새로운 일주일 운동시간(분) 연속형 변수를 생성
+218         * 응답거부/모름: 삭제 */
+219        /*hard 변수*/
+220        hard=0;
+221        if pha_04z1>8 then delete;
+222        else if pha_05z1 not in (77,99) and pha_06z1 not in (77,99) then hard=(pha_05z1*60+pha_06z1)*pha_04z1;
+223        else delete;
+224        /*normal 변수*/
+225        normal=0;
+226        if pha_07z1>8 then delete;
+227        else if pha_08z1 not in (77,99) and pha_09z1 not in (77,99) then normal=(pha_08z1*60+pha_09z1)*pha_07z1;
+228        else delete;
+229        /*hard+normal*/
+230        Exercise=hard+normal;
+231        run;
+NOTE: DATA WORK.C
+
+
+NOTE: There were 60 observations read from the data set WORK.B.
+NOTE: The data set WORK.C has 60 observations and 39 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+232
+233        /*최종 데이터 저장*/
+234        data finalPJ_data;
+235        set c;
+236        keep Stress Satisfaction Contact Activity sex age Income Economy SelfHealth SleepLoss Marry Exercise;
+237        run;
+NOTE: DATA WORK.FINALPJ_DATA
+
+
+NOTE: There were 60 observations read from the data set WORK.C.
+NOTE: The data set WORK.FINALPJ_DATA has 60 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+238
+239
+240
+241
+242
+243

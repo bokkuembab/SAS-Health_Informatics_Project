@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_analysis",
+  "source_file": "20207015_WYJ_final.sas",
+  "source_blob_sha": "c7b9edc0805a0d7966bfa2d51d2a5a2ac8d9d771",
+  "source_commit": "75d7319afa1117db2a9219c1df5023b27a1bcc07",
+  "notes": "Analysis section of 20207015_WYJ_final.sas run unmodified on a 100-row evenly spaced sample of FINALPJ_DATA.csv supplied as datalines"
+}

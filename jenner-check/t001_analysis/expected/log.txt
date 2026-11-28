@@ -1,0 +1,96 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data finalPJ_data;
+4            infile datalines dsd;
+5            input age sex Satisfaction Contact Activity Income Economy Stress SelfHealth SleepLoss Marry Exercise;
+6            datalines;
+107        ;
+108        run;
+NOTE: DATA WORK.FINALPJ_DATA
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set WORK.FINALPJ_DATA has 100 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+109
+110        /****Data analysis****/
+111        /*finalPJ_data*/
+112        /*종속변수: 삶의 만족도*/
+113        /*변수들의 Univariate 분석: 명목형변수-빈도,백분율, 연속형변수-평균, 표준편차*/
+114        proc freq data=finalPJ_data;
+115        table Satisfaction Contact Activity sex Income Economy Stress SelfHealth SleepLoss Marry; run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+116
+117        proc means data=finalPJ_data;
+118        var age Exercise; run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+119
+120
+121        /*By-variate 분석, 통계적 유의성 검정*/
+122        proc freq data=finalPJ_data;
+123        table (Contact Activity sex Income Economy Stress SelfHealth SleepLoss Marry)*Satisfaction/chisq nocol norow; run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+124
+125        proc ttest data=finalPJ_data;
+126        class Satisfaction; var age Exercise; run;
+NOTE: PROC TTEST data=WORK.FINALPJ_DATA
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel1.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot1.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+127
+128
+129        /*Multi-variate 분석, 변수 간 영향 분석*/
+130        proc logistic data=finalPJ_data;
+131        class Contact(ref='0') Activity(ref='0') sex Income(ref='0') Economy(ref='0') Stress(ref='0') SelfHealth(ref='0') SleepLoss(ref='0') Marry(ref='0');
+132        model Satisfaction (event='1')=Contact Activity sex age Income Economy Stress SelfHealth SleepLoss Marry Exercise;
+133        run;
+NOTE: PROC LOGISTIC data=WORK.FINALPJ_DATA
+
+134
+135
+136
+137
+138
+139
+140
+141
+142
+143
+144
+145
+146
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+163
+164
+165
+166
+167
+168
+169
+170
